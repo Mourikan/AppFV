@@ -6,6 +6,7 @@
     <color name="borde">#E2E8F0</color>
     <color name="texto_titulo">#111827</color>
     <color name="texto_material">#1E293B</color>
+    <color name="texto_subtitulo">#64748B</color>
     <color name="tarjeta_presionada">#E2E8F0</color>
     <color name="franja_normal">#F1F5F9</color>
     <color name="franja_normal_texto">#475569</color>

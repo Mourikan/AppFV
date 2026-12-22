@@ -1,56 +1,102 @@
 {
   "fecha_texto": "22 Dic 2026",
-  "epoch_ms": 1797921668269,
+  "epoch_ms": 1797923142327,
   "materiales": [
     {
       "id": "cobre_1ra",
       "nombre": "Cobre 1ra",
-      "precio_piso": 212.45
+      "categoria": "METALES CAROS",
+      "precio_piso": 211.32
     },
     {
       "id": "cobre_quemado",
       "nombre": "Cobre Quemado",
-      "precio_piso": 183.48
+      "categoria": "METALES CAROS",
+      "precio_piso": 182.51
     },
     {
       "id": "bronce",
       "nombre": "Bronce",
-      "precio_piso": 125.54
+      "categoria": "METALES CAROS",
+      "precio_piso": 124.87
+    },
+    {
+      "id": "cable_cobre",
+      "nombre": "Cable Cobre",
+      "categoria": "METALES CAROS",
+      "precio_piso": 88.75
+    },
+    {
+      "id": "acero_inoxidable",
+      "nombre": "Acero Inox",
+      "categoria": "METALES CAROS",
+      "precio_piso": 6.5
     },
     {
       "id": "aluminio_perfil",
       "nombre": "Aluminio Perfil",
+      "categoria": "ALUMINIO Y BATERÍAS",
       "precio_piso": 30.72
+    },
+    {
+      "id": "aluminio_grueso",
+      "nombre": "Aluminio Grueso",
+      "categoria": "ALUMINIO Y BATERÍAS",
+      "precio_piso": 34.62
     },
     {
       "id": "latas_aluminio",
       "nombre": "Latas Aluminio",
+      "categoria": "ALUMINIO Y BATERÍAS",
       "precio_piso": 23.46
+    },
+    {
+      "id": "bateria_carro",
+      "nombre": "Batería Carro",
+      "categoria": "ALUMINIO Y BATERÍAS",
+      "precio_piso": 9.0
     },
     {
       "id": "fierro_pesado",
       "nombre": "Fierro Pesado",
+      "categoria": "FIERRO",
       "precio_piso": 3.0
     },
     {
       "id": "fierro_mixto",
       "nombre": "Fierro Mixto",
+      "categoria": "FIERRO",
       "precio_piso": 2.5
     },
     {
       "id": "lamina",
       "nombre": "Lámina",
+      "categoria": "FIERRO",
       "precio_piso": 2.0
     },
     {
       "id": "pet",
       "nombre": "PET",
+      "categoria": "PLÁSTICOS Y PAPEL",
+      "precio_piso": 4.0
+    },
+    {
+      "id": "plastico_duro",
+      "nombre": "Plástico Duro",
+      "categoria": "PLÁSTICOS Y PAPEL",
       "precio_piso": 4.0
     },
     {
       "id": "carton",
       "nombre": "Cartón",
+      "categoria": "PLÁSTICOS Y PAPEL",
       "precio_piso": 1.5
+    },
+    {
+      "id": "papel_archivo",
+      "nombre": "Papel Archivo",
+      "categoria": "PLÁSTICOS Y PAPEL",
+      "precio_piso": 2.0
     }
   ]
 }

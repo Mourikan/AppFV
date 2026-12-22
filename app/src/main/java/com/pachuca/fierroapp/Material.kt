@@ -5,7 +5,8 @@ data class Material(
     val nombre: String,
     val precioPisoNacional: Double,
     val margenPorcentaje: Double,
-    val factorLocal: Double = 1.0
+    val factorLocal: Double = 1.0,
+    val categoria: String = ""
 ) {
     /** Precio a pagar por kilo, redondeado al múltiplo más cercano de $0.10 MXN. */
     fun calcularPrecioCompra(): Double {

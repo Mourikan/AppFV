@@ -55,11 +55,17 @@ class MainActivity : Activity() {
     private fun mostrarMateriales() {
         val contenedor = findViewById<LinearLayout>(R.id.contenedorMateriales)
         contenedor.removeAllViews()
-        repositorio.obtenerMateriales().chunked(2).forEach { par ->
-            val fila = layoutInflater.inflate(R.layout.fila_materiales, contenedor, false)
-            configurarBoton(fila.findViewById(R.id.btnIzquierdo), par[0])
-            configurarBoton(fila.findViewById(R.id.btnDerecho), par.getOrNull(1))
-            contenedor.addView(fila)
+        repositorio.obtenerMateriales().groupBy { it.categoria }.forEach { (categoria, grupo) ->
+            val subtitulo =
+                layoutInflater.inflate(R.layout.subtitulo_categoria, contenedor, false) as TextView
+            subtitulo.text = categoria
+            contenedor.addView(subtitulo)
+            grupo.chunked(2).forEach { par ->
+                val fila = layoutInflater.inflate(R.layout.fila_materiales, contenedor, false)
+                configurarBoton(fila.findViewById(R.id.btnIzquierdo), par[0])
+                configurarBoton(fila.findViewById(R.id.btnDerecho), par.getOrNull(1))
+                contenedor.addView(fila)
+            }
         }
     }
 
