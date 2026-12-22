@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blanco"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/txtNombreMaterial"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingTop="32dp"
+        android:paddingBottom="16dp"
+        android:textColor="@color/negro"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/pagar_por_kilo"
+        android:textColor="@color/negro"
+        android:textSize="22sp" />
+
+    <!-- 76sp; solo se reduce (Android 8+) si la letra ampliada del sistema no cabe en pantalla. -->
+    <TextView
+        android:id="@+id/txtPrecio"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:autoSizeMaxTextSize="76sp"
+        android:autoSizeMinTextSize="30sp"
+        android:autoSizeTextType="uniform"
+        android:gravity="center"
+        android:maxLines="1"
+        android:textColor="@color/precio"
+        android:textSize="76sp"
+        android:textStyle="bold"
+        tools:ignore="UnusedAttribute" />
+
+    <Button
+        android:id="@+id/btnRegresar"
+        android:layout_width="match_parent"
+        android:layout_height="88dp"
+        android:background="@drawable/fondo_boton_regresar"
+        android:stateListAnimator="@null"
+        android:text="@string/regresar"
+        android:textColor="@color/blanco"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+</LinearLayout>

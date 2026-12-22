@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Precio por Kilo</string>
+    <string name="titulo_principal">PRECIO POR KILO</string>
+    <string name="actualizado">Actualizado: %1$s</string>
+    <string name="precios_antiguos">PRECIOS ANTIGUOS: %1$s</string>
+    <string name="pagar_por_kilo">PAGAR POR KILO:</string>
+    <string name="regresar">REGRESAR</string>
+</resources>
