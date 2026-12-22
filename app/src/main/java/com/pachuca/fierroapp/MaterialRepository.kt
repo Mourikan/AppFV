@@ -57,16 +57,16 @@ class MaterialRepository(context: Context) {
     }
 
     private fun materialesIniciales(): List<Material> = listOf(
-        Material("cobre_1ra", "Cobre 1ra", 144.00, MARGEN_INICIAL),
-        Material("cobre_quemado", "Cobre Quemado", 120.00, MARGEN_INICIAL),
-        Material("bronce", "Bronce", 82.00, MARGEN_INICIAL),
-        Material("aluminio_perfil", "Aluminio Perfil", 23.00, MARGEN_INICIAL),
-        Material("latas_aluminio", "Latas Aluminio", 17.50, MARGEN_INICIAL),
-        Material("fierro_pesado", "Fierro Pesado", 3.00, MARGEN_INICIAL),
-        Material("fierro_mixto", "Fierro Mixto", 2.50, MARGEN_INICIAL),
-        Material("lamina", "Lámina", 2.00, MARGEN_INICIAL),
-        Material("pet", "PET", 4.00, MARGEN_INICIAL),
-        Material("carton", "Cartón", 1.50, MARGEN_INICIAL)
+        Material("cobre_1ra", "Cobre 1ra", 207.20, MARGEN_COBRE),
+        Material("cobre_quemado", "Cobre Quemado", 179.00, MARGEN_COBRE),
+        Material("bronce", "Bronce", 122.50, MARGEN_COBRE),
+        Material("aluminio_perfil", "Aluminio Perfil", 32.20, MARGEN_GENERAL),
+        Material("latas_aluminio", "Latas Aluminio", 24.60, MARGEN_GENERAL),
+        Material("fierro_pesado", "Fierro Pesado", 3.00, MARGEN_GENERAL),
+        Material("fierro_mixto", "Fierro Mixto", 2.50, MARGEN_GENERAL),
+        Material("lamina", "Lámina", 2.00, MARGEN_GENERAL),
+        Material("pet", "PET", 4.00, MARGEN_GENERAL),
+        Material("carton", "Cartón", 1.50, MARGEN_GENERAL)
     )
 
     private fun aJson(materiales: List<Material>): String {
@@ -99,7 +99,8 @@ class MaterialRepository(context: Context) {
         private const val CLAVE_FECHA_TEXTO = "ultimaActualizacionTexto"
         private const val CLAVE_FECHA_EPOCH = "ultimaActualizacionEpochMs"
         private const val FECHA_INICIAL = "21 Dic 2026"
-        private const val MARGEN_INICIAL = 25.0
+        private const val MARGEN_COBRE = 17.0
+        private const val MARGEN_GENERAL = 25.0
         private const val LIMITE_DESACTUALIZADO_MS = 259200000L
     }
 }

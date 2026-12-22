@@ -1,31 +1,31 @@
 {
   "fecha_texto": "22 Dic 2026",
-  "epoch_ms": 1797920098227,
+  "epoch_ms": 1797921668269,
   "materiales": [
     {
       "id": "cobre_1ra",
       "nombre": "Cobre 1ra",
-      "precio_piso": 143.0
+      "precio_piso": 212.45
     },
     {
       "id": "cobre_quemado",
       "nombre": "Cobre Quemado",
-      "precio_piso": 119.0
+      "precio_piso": 183.48
     },
     {
       "id": "bronce",
       "nombre": "Bronce",
-      "precio_piso": 81.0
+      "precio_piso": 125.54
     },
     {
       "id": "aluminio_perfil",
       "nombre": "Aluminio Perfil",
-      "precio_piso": 23.0
+      "precio_piso": 30.72
     },
     {
       "id": "latas_aluminio",
       "nombre": "Latas Aluminio",
-      "precio_piso": 17.5
+      "precio_piso": 23.46
     },
     {
       "id": "fierro_pesado",

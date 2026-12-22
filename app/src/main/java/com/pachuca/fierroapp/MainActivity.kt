@@ -7,6 +7,7 @@ import android.os.Bundle
 import android.text.StaticLayout
 import android.text.TextPaint
 import android.util.TypedValue
+import android.view.HapticFeedbackConstants
 import android.view.View
 import android.widget.Button
 import android.widget.LinearLayout
@@ -66,8 +67,10 @@ class MainActivity : Activity() {
             return
         }
         boton.text = material.nombre
+        boton.background = Categoria.de(material.id).crearTarjeta(this)
         ajustarTexto(boton)
         boton.setOnClickListener {
+            it.performHapticFeedback(HapticFeedbackConstants.VIRTUAL_KEY)
             startActivity(
                 Intent(this, DetallePrecioActivity::class.java)
                     .putExtra(DetallePrecioActivity.EXTRA_MATERIAL_ID, material.id)

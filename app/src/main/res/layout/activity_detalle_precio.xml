@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/blanco"
     android:orientation="vertical">
+
+    <View
+        android:id="@+id/franjaCategoria"
+        android:layout_width="match_parent"
+        android:layout_height="24dp" />
 
     <TextView
         android:id="@+id/txtNombreMaterial"
@@ -27,21 +31,19 @@
         android:textColor="@color/negro"
         android:textSize="22sp" />
 
-    <!-- 76sp; solo se reduce (Android 8+) si la letra ampliada del sistema no cabe en pantalla. -->
+    <!-- 76sp; DetallePrecioActivity lo reduce solo si no cabe a lo ancho. -->
     <TextView
         android:id="@+id/txtPrecio"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:autoSizeMaxTextSize="76sp"
-        android:autoSizeMinTextSize="30sp"
-        android:autoSizeTextType="uniform"
         android:gravity="center"
         android:maxLines="1"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
         android:textColor="@color/precio"
         android:textSize="76sp"
-        android:textStyle="bold"
-        tools:ignore="UnusedAttribute" />
+        android:textStyle="bold" />
 
     <Button
         android:id="@+id/btnRegresar"

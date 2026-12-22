@@ -2,4 +2,7 @@
 <resources>
     <dimen name="margen_cuadricula">6dp</dimen>
     <dimen name="margen_boton">6dp</dimen>
+    <dimen name="tarjeta_borde">3dp</dimen>
+    <dimen name="tarjeta_radio">14dp</dimen>
+    <dimen name="tarjeta_canto">5dp</dimen>
 </resources>
