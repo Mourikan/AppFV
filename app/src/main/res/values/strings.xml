@@ -6,4 +6,19 @@
     <string name="precios_antiguos">PRECIOS ANTIGUOS: %1$s</string>
     <string name="pagar_por_kilo">PAGAR POR KILO:</string>
     <string name="regresar">REGRESAR</string>
+
+    <string name="titulo_configuracion">CONFIGURACIÓN</string>
+    <string name="margen_global">Margen global (%)</string>
+    <string name="aplicar_margen">APLICAR MARGEN A TODOS</string>
+    <string name="precio_piso">Precio piso ($/kg)</string>
+    <string name="margen">Margen (%)</string>
+    <string name="guardar_cambios">GUARDAR CAMBIOS</string>
+    <string name="sincronizar">SINCRONIZAR CON INTERNET AHORA</string>
+    <string name="cerrar">CERRAR</string>
+    <string name="margen_aplicado">Margen aplicado a todos</string>
+    <string name="cambios_guardados">Cambios guardados</string>
+    <string name="precios_actualizados">Precios actualizados</string>
+    <string name="sin_conexion">Sin conexión</string>
+    <string name="error_piso">Escribe un precio mayor a 0 y menor a 500</string>
+    <string name="error_margen">Escribe un margen de 0 a menos de 100</string>
 </resources>

@@ -1,0 +1,56 @@
+{
+  "fecha_texto": "22 Dic 2026",
+  "epoch_ms": 1797920098227,
+  "materiales": [
+    {
+      "id": "cobre_1ra",
+      "nombre": "Cobre 1ra",
+      "precio_piso": 143.0
+    },
+    {
+      "id": "cobre_quemado",
+      "nombre": "Cobre Quemado",
+      "precio_piso": 119.0
+    },
+    {
+      "id": "bronce",
+      "nombre": "Bronce",
+      "precio_piso": 81.0
+    },
+    {
+      "id": "aluminio_perfil",
+      "nombre": "Aluminio Perfil",
+      "precio_piso": 23.0
+    },
+    {
+      "id": "latas_aluminio",
+      "nombre": "Latas Aluminio",
+      "precio_piso": 17.5
+    },
+    {
+      "id": "fierro_pesado",
+      "nombre": "Fierro Pesado",
+      "precio_piso": 3.0
+    },
+    {
+      "id": "fierro_mixto",
+      "nombre": "Fierro Mixto",
+      "precio_piso": 2.5
+    },
+    {
+      "id": "lamina",
+      "nombre": "Lámina",
+      "precio_piso": 2.0
+    },
+    {
+      "id": "pet",
+      "nombre": "PET",
+      "precio_piso": 4.0
+    },
+    {
+      "id": "carton",
+      "nombre": "Cartón",
+      "precio_piso": 1.5
+    }
+  ]
+}

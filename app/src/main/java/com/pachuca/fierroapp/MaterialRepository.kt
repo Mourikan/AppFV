@@ -32,11 +32,25 @@ class MaterialRepository(context: Context) {
     fun estaDesactualizado(): Boolean =
         (System.currentTimeMillis() - ultimaActualizacionEpochMs) > LIMITE_DESACTUALIZADO_MS
 
-    private fun guardarDatosIniciales() {
-        val json = JSONArray()
-        materialesIniciales().forEach { json.put(aJson(it)) }
+    fun guardarMateriales(materiales: List<Material>) {
+        prefs.edit().putString(CLAVE_MATERIALES, aJson(materiales)).apply()
+    }
+
+    /** Cambia solo el precio piso; respeta el margen y el factor local del dueño. */
+    fun aplicarPreciosRemotos(remotos: PreciosRemotos) {
+        val materiales = obtenerMateriales().map {
+            it.copy(precioPisoNacional = remotos.preciosPorId[it.id] ?: it.precioPisoNacional)
+        }
         prefs.edit()
-            .putString(CLAVE_MATERIALES, json.toString())
+            .putString(CLAVE_MATERIALES, aJson(materiales))
+            .putString(CLAVE_FECHA_TEXTO, remotos.fechaTexto)
+            .putLong(CLAVE_FECHA_EPOCH, remotos.epochMs)
+            .apply()
+    }
+
+    private fun guardarDatosIniciales() {
+        prefs.edit()
+            .putString(CLAVE_MATERIALES, aJson(materialesIniciales()))
             .putString(CLAVE_FECHA_TEXTO, FECHA_INICIAL)
             .putLong(CLAVE_FECHA_EPOCH, System.currentTimeMillis())
             .apply()
@@ -55,6 +69,12 @@ class MaterialRepository(context: Context) {
         Material("carton", "Cartón", 1.50, MARGEN_INICIAL)
     )
 
+    private fun aJson(materiales: List<Material>): String {
+        val json = JSONArray()
+        materiales.forEach { json.put(aJson(it)) }
+        return json.toString()
+    }
+
     private fun aJson(material: Material): JSONObject = JSONObject()
         .put("id", material.id)
         .put("nombre", material.nombre)
@@ -70,13 +90,16 @@ class MaterialRepository(context: Context) {
         factorLocal = json.optDouble("factorLocal", 1.0)
     )
 
-    private companion object {
-        const val PREFS_NOMBRE = "fierroapp_precios"
-        const val CLAVE_MATERIALES = "materiales"
-        const val CLAVE_FECHA_TEXTO = "ultimaActualizacionTexto"
-        const val CLAVE_FECHA_EPOCH = "ultimaActualizacionEpochMs"
-        const val FECHA_INICIAL = "21 Dic 2026"
-        const val MARGEN_INICIAL = 25.0
-        const val LIMITE_DESACTUALIZADO_MS = 259200000L
+    companion object {
+        const val PRECIOS_URL =
+            "https://raw.githubusercontent.com/Mourikan/AppFV/main/data/precios.json"
+
+        private const val PREFS_NOMBRE = "fierroapp_precios"
+        private const val CLAVE_MATERIALES = "materiales"
+        private const val CLAVE_FECHA_TEXTO = "ultimaActualizacionTexto"
+        private const val CLAVE_FECHA_EPOCH = "ultimaActualizacionEpochMs"
+        private const val FECHA_INICIAL = "21 Dic 2026"
+        private const val MARGEN_INICIAL = 25.0
+        private const val LIMITE_DESACTUALIZADO_MS = 259200000L
     }
 }
