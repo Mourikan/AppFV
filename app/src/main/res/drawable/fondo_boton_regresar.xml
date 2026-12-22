@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:drawable="@color/boton_regresar_presionado" android:state_pressed="true" />
-    <item android:drawable="@color/boton_regresar" />
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/boton_regresar_presionado" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/boton_regresar" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
 </selector>

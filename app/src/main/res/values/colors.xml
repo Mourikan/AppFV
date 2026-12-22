@@ -2,17 +2,19 @@
 <resources>
     <color name="negro">#000000</color>
     <color name="blanco">#FFFFFF</color>
-    <color name="franja_normal">#333333</color>
-    <color name="franja_alerta">#B71C1C</color>
-    <color name="cobre_fondo">#FEF3C7</color>
-    <color name="cobre_borde">#B45309</color>
-    <color name="aluminio_fondo">#DBEAFE</color>
-    <color name="aluminio_borde">#1D4ED8</color>
-    <color name="fierro_fondo">#E5E7EB</color>
-    <color name="fierro_borde">#374151</color>
-    <color name="reciclable_fondo">#DCFCE7</color>
-    <color name="reciclable_borde">#15803D</color>
-    <color name="boton_regresar">#111111</color>
-    <color name="boton_regresar_presionado">#444444</color>
-    <color name="precio">#0B6E23</color>
+    <color name="fondo">#F8F9FA</color>
+    <color name="borde">#E2E8F0</color>
+    <color name="texto_titulo">#111827</color>
+    <color name="texto_material">#1E293B</color>
+    <color name="tarjeta_presionada">#E2E8F0</color>
+    <color name="franja_normal">#F1F5F9</color>
+    <color name="franja_normal_texto">#475569</color>
+    <color name="franja_alerta">#FEE2E2</color>
+    <color name="franja_alerta_texto">#B91C1C</color>
+    <color name="precio_fondo">#ECFDF5</color>
+    <color name="precio_borde">#10B981</color>
+    <color name="precio_etiqueta">#047857</color>
+    <color name="precio">#059669</color>
+    <color name="boton_regresar">#111827</color>
+    <color name="boton_regresar_presionado">#374151</color>
 </resources>

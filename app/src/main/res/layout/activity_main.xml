@@ -2,19 +2,25 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/blanco"
+    android:background="@color/fondo"
     android:orientation="vertical">
 
     <TextView
         android:id="@+id/txtTitulo"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:background="@color/blanco"
         android:gravity="center"
         android:padding="16dp"
         android:text="@string/titulo_principal"
-        android:textColor="@color/negro"
-        android:textSize="26sp"
+        android:textColor="@color/texto_titulo"
+        android:textSize="24sp"
         android:textStyle="bold" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/borde" />
 
     <TextView
         android:id="@+id/txtEstadoFecha"
@@ -23,8 +29,8 @@
         android:background="@color/franja_normal"
         android:gravity="center"
         android:padding="10dp"
-        android:textColor="@color/blanco"
-        android:textSize="18sp" />
+        android:textColor="@color/franja_normal_texto"
+        android:textSize="16sp" />
 
     <ScrollView
         android:layout_width="match_parent"

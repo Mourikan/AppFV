@@ -191,9 +191,13 @@ def main():
         print("::warning::Ningún material leído. Archivo sin cambios.")
         return
 
-    ahora = datetime.now(ZONA_PACHUCA)
-    datos["fecha_texto"] = f"{ahora.day:02d} {MESES[ahora.month - 1]} {ahora.year}"
-    datos["epoch_ms"] = int(time.time() * 1000)
+    # La fecha depende solo del cobre: si falla, la alerta de 3 días debe activarse.
+    if "cobre_1ra" in nuevos:
+        ahora = datetime.now(ZONA_PACHUCA)
+        datos["fecha_texto"] = f"{ahora.day:02d} {MESES[ahora.month - 1]} {ahora.year}"
+        datos["epoch_ms"] = int(time.time() * 1000)
+    else:
+        print(f"::warning::Sin cobre: se conserva la fecha {datos['fecha_texto']}")
     guardar(datos)
     print(f"{leidos} de {len(datos['materiales'])} materiales actualizados.")
 

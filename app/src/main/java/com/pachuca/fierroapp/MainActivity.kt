@@ -41,10 +41,12 @@ class MainActivity : Activity() {
         val fecha = repositorio.ultimaActualizacionTexto
         if (repositorio.estaDesactualizado()) {
             franja.setBackgroundColor(getColor(R.color.franja_alerta))
+            franja.setTextColor(getColor(R.color.franja_alerta_texto))
             franja.setTypeface(Typeface.DEFAULT, Typeface.BOLD)
             franja.text = getString(R.string.precios_antiguos, fecha)
         } else {
             franja.setBackgroundColor(getColor(R.color.franja_normal))
+            franja.setTextColor(getColor(R.color.franja_normal_texto))
             franja.setTypeface(Typeface.DEFAULT, Typeface.NORMAL)
             franja.text = getString(R.string.actualizado, fecha)
         }
@@ -67,7 +69,6 @@ class MainActivity : Activity() {
             return
         }
         boton.text = material.nombre
-        boton.background = Categoria.de(material.id).crearTarjeta(this)
         ajustarTexto(boton)
         boton.setOnClickListener {
             it.performHapticFeedback(HapticFeedbackConstants.VIRTUAL_KEY)

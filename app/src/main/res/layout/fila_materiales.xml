@@ -11,6 +11,7 @@
         android:layout_height="match_parent"
         android:layout_margin="@dimen/margen_boton"
         android:layout_weight="1"
+        android:background="@drawable/fondo_tarjeta_material"
         android:breakStrategy="simple"
         android:ellipsize="none"
         android:gravity="center"
@@ -20,8 +21,8 @@
         android:padding="10dp"
         android:stateListAnimator="@null"
         android:textAllCaps="false"
-        android:textColor="@color/negro"
-        android:textSize="20sp"
+        android:textColor="@color/texto_material"
+        android:textSize="19sp"
         android:textStyle="bold" />
 
     <Button
@@ -30,6 +31,7 @@
         android:layout_height="match_parent"
         android:layout_margin="@dimen/margen_boton"
         android:layout_weight="1"
+        android:background="@drawable/fondo_tarjeta_material"
         android:breakStrategy="simple"
         android:ellipsize="none"
         android:gravity="center"
@@ -39,7 +41,7 @@
         android:padding="10dp"
         android:stateListAnimator="@null"
         android:textAllCaps="false"
-        android:textColor="@color/negro"
-        android:textSize="20sp"
+        android:textColor="@color/texto_material"
+        android:textSize="19sp"
         android:textStyle="bold" />
 </LinearLayout>

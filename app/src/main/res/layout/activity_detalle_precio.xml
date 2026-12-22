@@ -3,56 +3,66 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/blanco"
-    android:orientation="vertical">
-
-    <View
-        android:id="@+id/franjaCategoria"
-        android:layout_width="match_parent"
-        android:layout_height="24dp" />
+    android:orientation="vertical"
+    android:padding="@dimen/margen_detalle">
 
     <TextView
         android:id="@+id/txtNombreMaterial"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center"
-        android:paddingLeft="16dp"
-        android:paddingRight="16dp"
-        android:paddingTop="32dp"
+        android:paddingTop="16dp"
         android:paddingBottom="16dp"
-        android:textColor="@color/negro"
-        android:textSize="34sp"
+        android:textColor="@color/texto_titulo"
+        android:textSize="32sp"
         android:textStyle="bold" />
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center"
-        android:text="@string/pagar_por_kilo"
-        android:textColor="@color/negro"
-        android:textSize="22sp" />
-
-    <!-- 76sp; DetallePrecioActivity lo reduce solo si no cabe a lo ancho. -->
-    <TextView
-        android:id="@+id/txtPrecio"
+    <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1"
-        android:gravity="center"
-        android:maxLines="1"
-        android:paddingLeft="12dp"
-        android:paddingRight="12dp"
-        android:textColor="@color/precio"
-        android:textSize="76sp"
-        android:textStyle="bold" />
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/fondo_tarjeta_precio"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/relleno_tarjeta_precio"
+            android:paddingTop="28dp"
+            android:paddingRight="@dimen/relleno_tarjeta_precio"
+            android:paddingBottom="28dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/pagar_por_kilo"
+                android:textColor="@color/precio_etiqueta"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!-- 72sp; DetallePrecioActivity lo reduce solo si no cabe a lo ancho. -->
+            <TextView
+                android:id="@+id/txtPrecio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:maxLines="1"
+                android:textColor="@color/precio"
+                android:textSize="72sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </FrameLayout>
 
     <Button
         android:id="@+id/btnRegresar"
         android:layout_width="match_parent"
-        android:layout_height="88dp"
+        android:layout_height="84dp"
         android:background="@drawable/fondo_boton_regresar"
         android:stateListAnimator="@null"
         android:text="@string/regresar"
         android:textColor="@color/blanco"
-        android:textSize="26sp"
+        android:textSize="22sp"
         android:textStyle="bold" />
 </LinearLayout>

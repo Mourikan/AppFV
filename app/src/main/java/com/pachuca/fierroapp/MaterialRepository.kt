@@ -92,7 +92,7 @@ class MaterialRepository(context: Context) {
 
     companion object {
         const val PRECIOS_URL =
-            "https://raw.githubusercontent.com/Mourikan/AppFV/main/data/precios.json"
+            "https://raw.githubusercontent.com/Mourikan/AppFV/claude/inspiring-goodall-nq0hl9/data/precios.json"
 
         private const val PREFS_NOMBRE = "fierroapp_precios"
         private const val CLAVE_MATERIALES = "materiales"
