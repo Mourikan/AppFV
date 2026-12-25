@@ -1,30 +1,30 @@
 {
-  "fecha_texto": "24 Dic 2026",
-  "epoch_ms": 1798140239856,
+  "fecha_texto": "25 Dic 2026",
+  "epoch_ms": 1798225945815,
   "materiales": [
     {
       "id": "cobre_1ra",
       "nombre": "Cobre 1ra",
       "categoria": "METALES CAROS",
-      "precio_piso": 213.22
+      "precio_piso": 212.66
     },
     {
       "id": "cobre_quemado",
       "nombre": "Cobre Quemado",
       "categoria": "METALES CAROS",
-      "precio_piso": 184.14
+      "precio_piso": 183.66
     },
     {
       "id": "bronce",
       "nombre": "Bronce",
       "categoria": "METALES CAROS",
-      "precio_piso": 125.99
+      "precio_piso": 125.66
     },
     {
       "id": "cable_cobre",
       "nombre": "Cable Cobre",
       "categoria": "METALES CAROS",
-      "precio_piso": 89.55
+      "precio_piso": 89.32
     },
     {
       "id": "acero_inoxidable",
@@ -36,19 +36,19 @@
       "id": "aluminio_perfil",
       "nombre": "Aluminio Perfil",
       "categoria": "ALUMINIO Y BATERÍAS",
-      "precio_piso": 28.33
+      "precio_piso": 28.25
     },
     {
       "id": "aluminio_grueso",
       "nombre": "Aluminio Grueso",
       "categoria": "ALUMINIO Y BATERÍAS",
-      "precio_piso": 31.94
+      "precio_piso": 31.84
     },
     {
       "id": "latas_aluminio",
       "nombre": "Latas Aluminio",
       "categoria": "ALUMINIO Y BATERÍAS",
-      "precio_piso": 21.64
+      "precio_piso": 21.57
     },
     {
       "id": "bateria_carro",
