@@ -103,5 +103,17 @@
       "pet": 4.0,
       "carton": 1.5
     }
+  },
+  {
+    "fecha": "2026-12-27",
+    "precios": {
+      "cobre_1ra": 212.42,
+      "cobre_quemado": 183.46,
+      "bronce": 125.52,
+      "aluminio_perfil": 28.67,
+      "aluminio_grueso": 32.32,
+      "latas_aluminio": 21.89,
+      "cable_cobre": 89.22
+    }
   }
 ]
