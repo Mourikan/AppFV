@@ -136,5 +136,26 @@
       "pet": 4.0,
       "carton": 1.5
     }
+  },
+  {
+    "fecha": "2026-12-29",
+    "precios": {
+      "cobre_1ra": 209.94,
+      "cobre_quemado": 181.31,
+      "bronce": 124.05,
+      "aluminio_perfil": 28.23,
+      "aluminio_grueso": 31.83,
+      "latas_aluminio": 21.56,
+      "cable_cobre": 88.17,
+      "acero_inoxidable": 6.5,
+      "bateria_carro": 9.0,
+      "plastico_duro": 4.0,
+      "papel_archivo": 2.0,
+      "fierro_pesado": 3.0,
+      "fierro_mixto": 2.5,
+      "lamina": 2.0,
+      "pet": 4.0,
+      "carton": 1.5
+    }
   }
 ]
